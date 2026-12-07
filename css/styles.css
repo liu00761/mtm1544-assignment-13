@@ -316,7 +316,7 @@ form {
 
 /* important to have and one of the only good uses of !important because it has to override everything of someone has reduced motion settings.*/
 @media (prefers-reduced-motion: reduce) {
-
+/* has been tested to work both on and off */
     *,
     *::before,
     *::after {
